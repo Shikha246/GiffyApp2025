@@ -96,7 +96,17 @@ npm start
 - Smooth browsing experience
 
 ---
+## 🔐 Environment Variables
 
+Create a `.env` file in the root directory:
+
+```env
+REACT_APP_GIPHY_API_KEY=your_giphy_api_key
+```
+
+Replace `your_giphy_api_key` with your API key from Giphy Developers.
+
+---
 
 
 ## 📡 API Reference
